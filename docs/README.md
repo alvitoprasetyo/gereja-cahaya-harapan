@@ -50,8 +50,8 @@ HTML, CSS, dan JavaScript tanpa framework. Layanan luar yang dipakai:
 |---|---|
 | `index.html` | Halaman dan teks. Teks Inggris ada di atribut `data-en` |
 | `style.css` | Tampilan, animasi, dan hover |
-| `situs.js` | Data komsel, filter, formulir, dialog, dan pengganti bahasa |
-| `ikon.svg`, `docs/pratinjau.png` | Ikon tab dan gambar saat tautan dibagikan |
+| `script.js` | Data komsel, filter, formulir, dialog, dan pengganti bahasa |
+| `docs/ikon.svg`, `docs/pratinjau.png` | Ikon tab dan gambar saat tautan dibagikan |
 | `docs/brief-konten.md` | Brief isi website |
 
 Jam Ibadah Minggu tertulis di tiga tempat di `index.html`: Beranda, Jadwal Ibadah, dan kaki halaman. Ubah ketiganya jika jadwal berganti.
