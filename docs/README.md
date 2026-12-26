@@ -2,7 +2,7 @@
 
 Laporan proyek website profil gereja, dibuat sebagai contoh karya portfolio. Gereja, nama, nomor, dan alamatnya adalah data contoh.
 
-Status per 26 Desember 2026: halaman selesai dibuat, belum dipublikasikan.
+Situs: <https://alvitoprasetyo.github.io/gereja-cahaya-harapan/>
 
 ## Ringkasan
 
@@ -73,7 +73,6 @@ Belum diuji: Safari, Firefox, ponsel sungguhan, pembaca layar, mode "kurangi ger
 
 ## Sebelum dipublikasikan
 
-- [ ] Ganti `GANTI_ALAMAT` di `index.html` dengan alamat situs
 - [ ] Buat ulang `docs/pratinjau.png`, karena masih menampilkan Beranda versi lama
 - [ ] Uji di Safari, Firefox, dan ponsel sungguhan
 
