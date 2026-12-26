@@ -1,0 +1,9 @@
+.claude/
+.superpowers/
+.playwright-mcp/
+
+# Berkas kerja, hanya disimpan di komputer
+situs.test.js
+docs/contoh-frontend.html
+docs/superpowers/
+anti-slop/
