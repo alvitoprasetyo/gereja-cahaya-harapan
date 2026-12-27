@@ -78,6 +78,27 @@ h3 { font-size: 1.5rem; }
 .tombol-wa:hover, .tombol-wa.penuh { background: var(--hijau); color: var(--putih); }
 .tombol-wa.penuh:hover { background: #065f46; }
 
+/* Label di luar desain situs: abu-abu netral dan huruf bawaan perangkat. Di bawah kepala agar tidak menutupi menu. */
+.label-melayang {
+  position: fixed;
+  top: calc(var(--kepala) + 0.75rem);
+  left: 50%;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  max-width: calc(100% - 1.5rem);
+  padding-left: 1rem;
+  border-radius: 0.5rem;
+  background: #e5e7eb;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.3);
+  color: #1f2937;
+  font: 500 0.8125rem/1.4 system-ui, sans-serif;
+  transform: translateX(-50%);
+}
+.label-melayang button { flex: none; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 0.5rem; background: none; font-size: 1rem; }
+.label-melayang button:hover { background: #d1d5db; }
+
 /* Kepala */
 .kepala {
   position: fixed;

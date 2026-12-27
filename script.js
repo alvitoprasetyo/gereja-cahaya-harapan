@@ -24,6 +24,8 @@ function hidupkan() {
   let bahasa = 'id';
   let wilayah = '';
 
+  ambil('tutup-label').addEventListener('click', () => { ambil('label').hidden = true; });
+
   // Menu ponsel
   const tombolMenu = ambil('tombol-menu');
   const menu = ambil('menu');
