@@ -86,3 +86,9 @@ Jika dipakai gereja sungguhan:
 ## Kredit foto
 
 Semua foto berasal dari [Unsplash](https://unsplash.com). Orang di foto bukan orang yang disebut di halaman.
+
+| Foto | Fotografer |
+|---|---|
+| Gembala senior | [Satria Perkasa](https://unsplash.com/photos/VJTMn8E7C4M) |
+| Gembala Youth | [Albert Dera](https://unsplash.com/photos/ILip77SbmOE) |
+| Gembala Keluarga & Komsel | [Štefan Štefančík](https://unsplash.com/photos/QXevDflbl8A) |
